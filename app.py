@@ -16,7 +16,6 @@ from bone_age.models import (
     EfficientModel as BoneAgeModel,
     Predictor as AgePredictor,
     MultiTaskModel as SexModel,
-    SexPredictor,
 )
 
 import os
