@@ -8,7 +8,7 @@ Please refer for more information:
 * http://www.deeplasia.de/
 * https://github.com/aimi-bonn/Deeplasia
 
-[![Build Docker Image](https://github.com/sRassmann/deeplasia-service/actions/workflows/build.yml/badge.svg)](https://github.com/sRassmann/deeplasia-service/actions/workflows/build.yml)
+[![Build Docker Image](https://github.com/bone2gene/deeplasia-service/actions/workflows/build.yml/badge.svg)](https://github.com/bone2gene/deeplasia-service/actions/workflows/build.yml)
 
 ## How to Use
 
@@ -40,7 +40,7 @@ python flask run
 You can use our pre-built Docker image to run the application:
 
 ```sh
-docker run -p 8080:8080 -v ./models:/app/models ghcr.io/srassmann/deeplasia-service
+docker run -p 8080:8080 -v ./models:/app/models ghcr.io/bone2gene/deeplasia-service
 ```
 
 Or you can build the image yourself (clone this repository first):
@@ -65,12 +65,12 @@ Note, that this should match the number of threads specified with environment va
 e.g.:
 
 ```sh
-docker run -p 8080:8080 --cpus=2 -e "DEEPLASIA_THREADS=2" -v ./models:/app/models ghcr.io/srassmann/deeplasia-service
+docker run -p 8080:8080 --cpus=2 -e "DEEPLASIA_THREADS=2" -v ./models:/app/models ghcr.io/bone2gene/deeplasia-service
 ```
 
 ## API
 
-[![Swagger UI](https://img.shields.io/badge/-Swagger%20UI-%23Clojure?style=flat&logo=swagger&logoColor=white)](https://srassmann.github.io/deeplasia-service)
+[![Swagger UI](https://img.shields.io/badge/-Swagger%20UI-%23Clojure?style=flat&logo=swagger&logoColor=white)](https://bone2gene.github.io/deeplasia-service)
 
 Please refer to `deeplasia-api.yml` for an [OpenAPI](https://www.openapis.org/) specification of the API.
 
