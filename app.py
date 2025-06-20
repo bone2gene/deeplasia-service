@@ -16,11 +16,11 @@ from bone_age.models import (
     EfficientModel as BoneAgeModel,
     Predictor as AgePredictor,
     MultiTaskModel as SexModel,
-    SexPredictor,
 )
 
 import os
 
+logger = logging.getLogger(__name__)
 app = Flask(__name__)
 
 use_cuda = torch.cuda.is_available()

@@ -69,8 +69,6 @@ class FastSurferCNN(nn.Module):
     * Loss Function (weighted Cross-Entropy and dice loss)
 
     NOTE: the models do not compute soft-maxed values since it is calculated intrinsically inside of the loss
-
-    from https://github.com/sRassmann/mm-Fat-Seg/blob/master/fscnn/models.py commit 8b6b1a0
     """
 
     defaults = {
