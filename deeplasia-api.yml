@@ -44,10 +44,6 @@ components:
           type: number
           format: double
           example: 164.9562530517578
-        sex_predicted:
-          description: Whether the sex that was used for the prediction was also predicted or given in the configurations.
-          type: boolean
-          example: false
         used_sex:
           description: The sex that was used for the prediction.
           type: string
@@ -56,16 +52,13 @@ components:
             - male
       required:
         - bone_age
-        - sex_predicted
         - used_sex
     PredictionInput:
       description: Input to perform a bone age prediction.
       type: object
       properties:
         sex:
-          description: |
-            The sex of the person of whom the X-ray image was taken.
-            If not specified, sex is also predicted.
+          description: The sex of the person of whom the X-ray image was taken.
           type: string
           enum:
             - female
@@ -74,11 +67,21 @@ components:
           description: Whether to apply a mask before predicting bone age.
           type: boolean
           default: true
+        mask_crop:
+          description: The crop size for the mask.
+          type: number
+          format: double
+          default: 1.15
+        use_invChecker:
+          description: Whether to check if the X-ray image needs to be inverted before predicting bone age.
+          type: boolean
+          default: true
         file:
           description: The X-ray image.
           type: string
           format: binary
       required:
+        - sex
         - file
 tags:
   - name: boneAge
