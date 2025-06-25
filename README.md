@@ -113,5 +113,7 @@ We might think about storing the masks as a visual control as well as logging fe
 
 ## License
 
-This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
-To view a copy of this license, visit http://creativecommons.org/licenses/by-nc/4.0/
+This project is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License.
+You may use, share, and adapt the material for non-commercial purposes only, provided you give appropriate credit.
+
+[View full license text](https://creativecommons.org/licenses/by-nc/4.0/legalcode)
