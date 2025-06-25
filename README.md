@@ -113,4 +113,5 @@ We might think about storing the masks as a visual control as well as logging fe
 
 ## License
 
-The code in this repository and the image `deeplasia-service` are licensed under CC BY-NC-SA 4.0 DEED.
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+To view a copy of this license, visit http://creativecommons.org/licenses/by-nc/4.0/
